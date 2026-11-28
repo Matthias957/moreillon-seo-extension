@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Moreillon SEO-tillägg</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header class="brand">
+    <img src="brand/moreillon-logo.png" width="136" height="36" alt="Moreillon">
+    <span>SEO-tillägg</span>
+  </header>
+  <main>
+    <header class="page-header">
+      <div><h1>SEO på den här sidan</h1><p id="current-url"></p></div>
+      <div class="page-actions">
+        <button type="button" id="refresh" class="secondary">Läs om sidan</button>
+        <button type="button" id="save-audit" class="secondary" disabled>Spara rapport</button>
+      </div>
+    </header>
+    <p id="scan-status" role="status">Läser den öppna sidan …</p>
+    <nav aria-label="Granskningens innehåll" id="sections">
+      <button type="button" aria-pressed="true" data-section="overview">Översikt</button>
+      <button type="button" aria-pressed="false" data-section="headings">Rubriker</button>
+      <button type="button" aria-pressed="false" data-section="schema">Schema</button>
+      <button type="button" aria-pressed="false" data-section="links">Länkar</button>
+      <button type="button" aria-pressed="false" data-section="images">Bilder</button>
+      <button type="button" aria-pressed="false" data-section="social">Socialt &amp; språk</button>
+      <button type="button" aria-pressed="false" data-section="release">Före och efter</button>
+    </nav>
+    <section id="audit-panel" aria-label="Resultat"></section>
+    <section id="release-panel" hidden aria-labelledby="release-title">
+      <h2 id="release-title">Jämför sidan före och efter</h2>
+      <p>Spara den öppna sidan. Öppna den senare versionen och jämför.</p>
+      <div class="release-actions">
+        <button type="button" id="release-save" disabled>Spara före-versionen</button>
+        <button type="button" id="release-compare" disabled>Jämför med den här sidan</button>
+        <button type="button" id="release-clear" class="secondary" disabled>Ta bort sparad sida</button>
+      </div>
+      <p id="release-baseline"></p>
+      <p id="release-status" role="status"></p>
+      <div id="release-results"></div>
+      <button type="button" id="release-export" class="secondary" hidden>Spara jämförelsen</button>
+    </section>
+    <p class="scope">Läser HTML som webbläsaren har renderat i den här fliken. Granskar sidans taggar och innehåll. HTTP-svar och Googles indexering kontrolleras separat.</p>
+  </main>
+  <script type="module" src="popup.mjs"></script>
+  <script type="module" src="release.mjs"></script>
+</body>
+</html>
