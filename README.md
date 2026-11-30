@@ -1,6 +1,6 @@
 # Moreillon SEO-tillägg
 
-[Hämta installationsfilen från senaste GitHub-releasen](https://github.com/Matthias957/moreillon-seo-extension/releases/latest) · [Läs om tillägget på matthiasmoreillon.se](https://matthiasmoreillon.se/projekt/matthias-seo-plugin/)
+[Installera från Chrome Web Store](https://chromewebstore.google.com/detail/moreillon-seo-till%C3%A4gg/oeilpidakpmgdioogodbnjkniojjpfhk) · [Läs om tillägget på matthiasmoreillon.se](https://matthiasmoreillon.se/projekt/matthias-seo-plugin/)
 
 Klicka på Moreillons ikon i Chrome eller Vivaldi för att granska sidan du har öppen. Översikten visar sidtitel, metabeskrivning, canonical, robots-taggar och vad du bör kontrollera.
 
@@ -16,6 +16,12 @@ Klicka på Moreillons ikon i Chrome eller Vivaldi för att granska sidan du har 
 ![Tilläggets översikt med sidinformation och granskningspunkter](docs/oversikt.png)
 
 ## Installera eller uppdatera
+
+Öppna Chrome Web Store och välj **Lägg till**. Öppna sedan en webbsida och klicka på Moreillons ikon för att granska den.
+
+### Manuell installation
+
+[Hämta och packa upp den senaste versionen från GitHub](https://github.com/Matthias957/moreillon-seo-extension/releases/latest).
 
 1. Öppna `chrome://extensions` i Chrome eller Vivaldi.
 2. Slå på **Utvecklarläge**. Välj **Läs in okomprimerat** och välj mappen `extension` som innehåller `manifest.json`. Om samma mapp redan är inläst, klicka på **Läs in igen**.
